@@ -5,3 +5,4 @@
 // Fri, Oct 17, 2025  3:20:36 PM - Update Makefile
 // Fri, Oct 17, 2025  3:20:39 PM - Add script to purge CDN cache
 // Fri, Oct 17, 2025  3:20:43 PM - Bump version to 1.2.3
+// Fri, Oct 17, 2025  3:20:45 PM - Update dependencies
