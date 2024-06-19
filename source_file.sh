@@ -8,3 +8,4 @@
 // Fri, Oct 17, 2025  3:20:45 PM - Update dependencies
 // Fri, Oct 17, 2025  3:20:49 PM - Update project README
 // Fri, Oct 17, 2025  3:20:51 PM - Update system architecture diagrams
+// Fri, Oct 17, 2025  3:20:52 PM - Refactor environment configuration
