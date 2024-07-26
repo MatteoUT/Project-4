@@ -18,3 +18,4 @@
 // Fri, Oct 17, 2025  3:21:03 PM - De-duplicate code in controllers
 // Fri, Oct 17, 2025  3:21:05 PM - Simplify complex conditional logic
 // Fri, Oct 17, 2025  3:21:05 PM - Simplify complex conditional logic
+// Fri, Oct 17, 2025  3:21:05 PM - Add static asset compression
