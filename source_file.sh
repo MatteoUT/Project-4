@@ -30,3 +30,4 @@
 // Fri, Oct 17, 2025  3:21:15 PM - Refactor database seeding script
 // Fri, Oct 17, 2025  3:21:17 PM - Consolidate configuration files
 // Fri, Oct 17, 2025  3:21:21 PM - Improve build times
+// Fri, Oct 17, 2025  3:21:22 PM - Remove deprecated build flags
