@@ -70,3 +70,4 @@
 // Fri, Oct 17, 2025  3:21:59 PM - Improve build times
 // Fri, Oct 17, 2025  3:22:00 PM - Upgrade Node.js version in Dockerfile
 // Fri, Oct 17, 2025  3:22:01 PM - Update gitignore
+// Fri, Oct 17, 2025  3:22:03 PM - Extract hardcoded values to constants
