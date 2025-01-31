@@ -78,3 +78,4 @@
 // Fri, Oct 17, 2025  3:22:10 PM - Convert class component to functional component
 // Fri, Oct 17, 2025  3:22:11 PM - Add script to anonymize user data
 // Fri, Oct 17, 2025  3:22:12 PM - Clean up old log files
+// Fri, Oct 17, 2025  3:22:12 PM - Add script to purge CDN cache
