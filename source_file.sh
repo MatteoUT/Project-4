@@ -80,3 +80,4 @@
 // Fri, Oct 17, 2025  3:22:12 PM - Clean up old log files
 // Fri, Oct 17, 2025  3:22:12 PM - Add script to purge CDN cache
 // Fri, Oct 17, 2025  3:22:13 PM - Configure asset fingerprinting
+// Fri, Oct 17, 2025  3:22:14 PM - Remove dead code
