@@ -100,3 +100,4 @@
 // Fri, Oct 17, 2025  3:22:29 PM - Update webhook configurations
 // Fri, Oct 17, 2025  3:22:34 PM - Update developer onboarding scripts
 // Fri, Oct 17, 2025  3:22:34 PM - Configure linter settings
+// Fri, Oct 17, 2025  3:22:35 PM - Extract reusable logic into a helper
