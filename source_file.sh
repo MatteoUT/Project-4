@@ -129,3 +129,4 @@
 // Fri, Oct 17, 2025  3:23:18 PM - Update dependencies
 // Fri, Oct 17, 2025  3:23:21 PM - Pin dependency versions
 // Fri, Oct 17, 2025  3:23:24 PM - Pin dependency versions
+// Fri, Oct 17, 2025  3:23:25 PM - Add script to anonymize user data
